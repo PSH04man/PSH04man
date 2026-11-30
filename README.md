@@ -46,9 +46,9 @@
 
 | 분야 | 수업 | 만든 것 |
 |---|---|---|
-| Data | 데이터베이스 실무, 빅데이터 프로그래밍(Python), 빅데이터 시각화·플랫폼·모델링 실습 | |
+| Data | 데이터베이스 실무, 빅데이터 프로그래밍(Python), 빅데이터 시각화·플랫폼·모델링 실습 | [Cookdata](https://github.com/PSH04man/Cookdata) — Python 기초 문법 실습 |
 | Backend | 스프링부트 프레임워크 실습, 스프링부트 프로그래밍 | [SpringAiBasic](https://github.com/PSH04man/SpringAiBasic) — Spring Boot + OCR·NLP 실습 |
-| 언어 · CS | 프로그래밍 언어 실습, 자료구조, 소프트웨어공학 | [codingTest](https://github.com/PSH04man/codingTest) — 문제 풀이 |
+| 언어 · CS | 프로그래밍 언어 실습, 자료구조, 소프트웨어공학 | [myJava](https://github.com/PSH04man/myJava) — Java 기초 문법 · [c_study](https://github.com/PSH04man/c_study) — C 챕터별 예제 · [codingTest](https://github.com/PSH04man/codingTest) — 문제 풀이 |
 | Infra | 리눅스 OS 실습, 운영체제, K-PaaS 구축실습(NoSQL) | |
 | Frontend · App | Vue.js 프로그래밍, Flutter 프로그래밍 | |
 | AI | 생성형 AI 활용, AI 연계실습 | |
