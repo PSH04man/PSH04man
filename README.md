@@ -5,7 +5,6 @@
 </picture>
 
 <a href="mailto:psh04man@gmail.com"><img src="https://img.shields.io/badge/Email-psh04man@gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white"></a>
-<a href="https://github.com/KkeuDeok/kkeudeok"><img src="https://img.shields.io/badge/Project-끄덕-F2A93B?style=flat-square&logo=github&logoColor=white"></a>
 
 </div>
 
@@ -35,18 +34,6 @@
 
 <br>
 
-## 끄덕 KkeuDeok
-
-<img src="https://github.com/user-attachments/assets/8a2c14b1-798d-44ea-a571-92bdfcb864a3" alt="끄덕" width="100%">
-
-발달장애 아동을 위한 AI 감정·사회성 학습 웹 서비스입니다. 아이가 AI가 만든 이야기를 따라가며 친구의 감정을 읽고, 그 감정을 자기 표정과 손동작으로 따라 해 봅니다.
-
-- [제13회 전국 ICT융합 공모전](https://www.ictfestival.or.kr/) 출품 (2026.07 – 08, 3인 팀)
-- 저는 프론트엔드를 맡아 아동 학습 화면과 보호자 화면을 만들었습니다. 백엔드는 팀원들이 맡았습니다.
-- 사용 기술: JSP · JavaScript · CSS / Spring Boot · MariaDB · Gemini API · MediaPipe (팀 전체)
-
-<br>
-
 ## 배우고 있는 것
 
 <div align="center">
@@ -68,13 +55,22 @@
 
 <br>
 
+## 참여한 팀 프로젝트
+
+### 끄덕 KkeuDeok ([저장소](https://github.com/KkeuDeok/kkeudeok))
+
+발달장애 아동을 위한 AI 감정·사회성 학습 웹 서비스입니다.
+
+- [제13회 전국 ICT융합 공모전](https://www.ictfestival.or.kr/) 출품 (2026.07 – 08, 3인 팀)
+- 참여: 아동 학습 화면과 보호자 화면을 직접 써 보며 불편한 점을 찾고 개선 방향을 정리 (예: 온보딩 6 → 5단계, 오류 문구를 틀린 입력칸 옆에 표시)
+
+<br>
+
 ## 다음에 할 것
 
 - [ ] SQLD 취득
 - [ ] 정보처리산업기사 취득
 - [ ] 수업 실습을 GitHub에 정리해서 '만든 것' 칸 채우기
-- [ ] 끄덕에서 제가 만든 화면 코드를 직접 설명할 수 있게 되기
-
 <br>
 
 <div align="center">
